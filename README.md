@@ -2,6 +2,10 @@
 
 Um quebra-cabeça feito em **Python + Pygame**. O tabuleiro está cheio de setas, e o seu objetivo é tirar todas elas, uma por uma, na ordem certa. Quando a última seta sai, aparece a imagem escondida da fase.
 
+<p align="center">
+  <img src="imagens/menu.png" alt="Menu de fases do jogo Setas" width="320">
+</p>
+
 ## 🎮 Como jogar
 
 - **Clique em uma seta** e ela desliza na direção para onde aponta.
